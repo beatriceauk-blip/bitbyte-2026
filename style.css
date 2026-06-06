@@ -4,9 +4,10 @@ html, body {
 }
 
 body {
+  align-items: center;
   display: flex;
   height: 100vh;
-  justify-content: center;
+  flex-direction: column;
 }
 
 #p5-wrapper {
